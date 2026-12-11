@@ -7,10 +7,10 @@ const SOL = 1_000_000_000n;
 
 // ---- entry (breadth)
 const MAX_AGE_SLOTS = 200;
-const ENTRY_MIN_GAIN = 0.02;   // +2% vs create price
+const ENTRY_MIN_GAIN = 0.03;   // +3% vs create price
 const ENTRY_MAX_GAIN = 0.15;   // +15% vs create price
-const ENTRY_MIN_BUYERS = 2;
-const ENTRY_MIN_BUY_VOL_SOL = 0.2;
+const ENTRY_MIN_BUYERS = 5;
+const ENTRY_MIN_BUY_VOL_SOL = 1.0;
 const ENTRY_SIZE_SOL = 0.25;
 
 // ---- exits
