@@ -134,7 +134,7 @@ await runBot({
       if (ratio <= -STOP_LOSS) sellFrac = 1;
       if (info.peakPrice > 0 && price <= info.peakPrice * (1 - TRAIL) && ratio >= TRAIL_AFTER) sellFrac = 1;
       if (ratio >= TP2) sellFrac = 1;
-      else if (ratio >= TP1 && !info.tp1) { info.tp1 = true; sellFrac = 0.5; }
+      else if (ratio >= TP1 && !info.tp1) { info.tp1 = true; sellFrac = 1; }
       if (reserveSol >= HARVEST_RESERVE_SOL) sellFrac = Math.max(sellFrac, HARVEST_FRAC);
       const age = batch.slot - info.entrySlot;
       if (age >= TIME_EXIT_SLOTS && reserveSol < LOTTERY_RESERVE_SOL) sellFrac = 1;
